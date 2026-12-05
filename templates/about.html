@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="page-about">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>اعضای تیم آرتک استودیو | آشنایی با تیم</title>
+    <meta name="description" content="با اعضا و حوزه‌های کاری تیم آرتک استودیو در طراحی و توسعه وب‌سایت آشنا شوید.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="{{ canonical_url }}">
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:site_name" content="آرتک استودیو">
+    <meta property="og:title" content="اعضای تیم آرتک استودیو">
+    <meta property="og:description" content="آشنایی با اعضا و حوزه‌های کاری تیم آرتک استودیو.">
+    <meta property="og:url" content="{{ canonical_url }}">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0b1120">
+
+    
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}">
+</head>
+
+<body>
+    <!-- ==========================================================
+         BACKGROUND LOGO
+         ========================================================== -->
+    <div class="brand-background" aria-hidden="true">
+        <div class="brand-logo-watermark">
+            <img src="{{ url_for('static', filename='photos/about.webp') }}" alt="" />
+        </div>
+    </div>
+
+    <main class="page">
+        <!-- ==========================================================
+             TOP BAR
+             ========================================================== -->
+        <div class="top-area">
+            <a href="/home" class="brand">
+                <div class="brand-mark">
+                    <img src="{{ url_for('static', filename='photos/about2.webp') }}" alt="نشان آرتک استودیو" onerror="this.style.display='none'" />
+                </div>
+                <span class="brand-name">آرتک استودیو</span>
+            </a>
+
+            <div class="top-actions">
+                <!-- دکمه تغییر تم -->
+                <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="تغییر تم">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <!-- فانوس -->
+            <div id="cursor-glow"></div>
+
+                <a href="/home" class="back-home">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 12H5" />
+                        <path d="M12 19l-7-7 7-7" />
+                    </svg>
+                    بازگشت به خانه
+                </a>
+            </div>
+        </div>
+
+        <!-- ==========================================================
+             HERO
+             ========================================================== -->
+        <header class="hero">
+            
+            <h1>اعضای <span>تیم</span></h1>
+            <p>
+                پشت هر محصول دیجیتال موفق، تیمی از افراد متخصص، خلاق
+                و مسئولیت‌پذیر قرار دارد. با اعضای تیم‌های مختلف آرتک آشنا شوید.
+            </p>
+        </header>
+
+        <!-- ==========================================================
+             TEAMS
+             ========================================================== -->
+        <section class="teams">
+
+            <!-- ===================================================
+                 TEAM 01 — BACKEND
+                 =================================================== -->
+            <article class="team">
+                <div class="team-header">
+                    <div class="team-title-wrap">
+                        <div class="team-number">01</div>
+                        <div>
+                            <h2>تیم بک‌اند</h2>
+                            <p>Backend Development</p>
+                        </div>
+                    </div>
+                    <div class="team-line"></div>
+                </div>
+
+                <!-- MANAGER -->
+                <div class="manager-card">
+                    <div class="manager-image">
+                        <img src="{{ url_for('static', filename='photos/member1.webp') }}" alt="فرزاد رفیعی" />
+                    </div>
+                    <div class="person-content">
+                        <span class="person-role">مدیر تیم بک‌اند</span>
+                        <h3 class="person-name">فرزاد رفیعی</h3>
+                        <div class="person-details">
+                            <div class="detail">
+                                <span class="detail-label">تحصیلات</span>
+                                <span class="detail-value">کارشناسی مهندسی کامپیوتر</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">دانشگاه</span>
+                                <span class="detail-value">دانشگاه تهران</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تخصص</span>
+                                <span class="detail-value">Python · Rust · C++ · Django · MySQL</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">سابقه</span>
+                                <span class="detail-value">4 سال تجربه توسعه نرم‌افزار و سیستم های امنیت</span>
+                            </div>
+                        </div>
+                        <p class="manager-bio">
+                            توسعه‌دهنده ارشد نرم‌افزار با تمرکز بر معماری
+                            سیستم‌های تحت وب، طراحی API و ساخت سرویس‌های
+                            مقیاس‌پذیر.
+                        </p>
+                    </div>
+                    <a class="linkedin" href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn فرزاد رفیی">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6.5 8.5H3V21h3.5V8.5ZM4.75 3A2.05 2.05 0 1 0 4.75 7.1 2.05 2.05 0 0 0 4.75 3ZM21 13.8c0-3.77-2.01-5.53-4.69-5.53-2.15 0-3.11 1.18-3.65 2.01V8.5H9.16V21h3.5v-7.2c0-1.63.31-3.2 2.33-3.2 1.99 0 2.02 1.86 2.02 3.31V21H21v-7.2Z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- SENIOR MEMBERS -->
+                <div class="members-grid">
+                    <div class="member">
+                        <div class="member-top">
+                            <h3 class="member-name"> علی رضایی</h3>
+                            <span class="senior-badge">SENIOR</span>
+                        </div>
+                        <div class="member-info">
+                            <div class="detail">
+                                <span class="detail-label">نقش</span>
+                                <span class="detail-value">Senior Backend Developer</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تحصیلات</span>
+                                <span class="detail-value">مهندسی کامپیوتر</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">دانشگاه</span>
+                                <span class="detail-value">دانشگاه تهران</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تخصص</span>
+                                <span class="detail-value">Django · PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member">
+                        <div class="member-top">
+                            <h3 class="member-name">امیرحسین اسکندری</h3>
+                            <span class="senior-badge">SENIOR</span>
+                        </div>
+                        <div class="member-info">
+                            <div class="detail">
+                                <span class="detail-label">نقش</span>
+                                <span class="detail-value">Senior Backend Developer</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تحصیلات</span>
+                                <span class="detail-value">مهندسی کامپیوتر</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">دانشگاه</span>
+                                <span class="detail-value">دانشگاه علوم تحقیقات</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تخصص</span>
+                                <span class="detail-value">Node.js · Databases</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ===================================================
+                 TEAM 02 — FRONTEND
+                 =================================================== -->
+            <article class="team">
+                <div class="team-header">
+                    <div class="team-title-wrap">
+                        <div class="team-number">02</div>
+                        <div>
+                            <h2>تیم فرانت‌اند</h2>
+                            <p>Frontend Development</p>
+                        </div>
+                    </div>
+                    <div class="team-line"></div>
+                </div>
+
+                <div class="manager-card">
+                    <div class="manager-image">
+                        <img src="{{ url_for('static', filename='photos/member2.webp') }}" alt="محمدمتین بابائی" />
+                    </div>
+                    <div class="person-content">
+                        <span class="person-role">مدیر تیم فرانت‌اند</span>
+                        <h3 class="person-name">محمدمتین بابائی</h3>
+                        <div class="person-details">
+                            <div class="detail">
+                                <span class="detail-label">تحصیلات</span>
+                                <span class="detail-value">کارشناسی کامپیوتر-ارشد بازرگانی</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">دانشگاه</span>
+                                <span class="detail-value">دانشگاه تهران</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تخصص</span>
+                                <span class="detail-value">React · JavaScript · UI</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">سابقه</span>
+                                <span class="detail-value">۷ سال توسعه Frontend</span>
+                            </div>
+                        </div>
+                        <p class="manager-bio">
+                            متخصص توسعه رابط‌های کاربری مدرن با تمرکز بر
+                            عملکرد، تجربه کاربری و معماری Frontend.
+                        </p>
+                    </div>
+                    <a class="linkedin" href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn محمدمتین بابائی">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6.5 8.5H3V21h3.5V8.5ZM4.75 3A2.05 2.05 0 1 0 4.75 7.1 2.05 2.05 0 0 0 4.75 3ZM21 13.8c0-3.77-2.01-5.53-4.69-5.53-2.15 0-3.11 1.18-3.65 2.01V8.5H9.16V21h3.5v-7.2c0-1.63.31-3.2 2.33-3.2 1.99 0 2.02 1.86 2.02 3.31V21H21v-7.2Z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="members-grid">
+                    <div class="member">
+                        <div class="member-top">
+                            <h3 class="member-name">سجاد صادق دوست</h3>
+                            <span class="senior-badge">SENIOR</span>
+                        </div>
+                        <div class="member-info">
+                            <div class="detail">
+                                <span class="detail-label">نقش</span>
+                                <span class="detail-value">Senior Frontend Developer</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تحصیلات</span>
+                                <span class="detail-value">مهندسی کامپیوتر</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">دانشگاه</span>
+                                <span class="detail-value">دانشگاه تهران</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تخصص</span>
+                                <span class="detail-value">React · Next.js</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member">
+                        <div class="member-top">
+                            <h3 class="member-name">امیرفاضل شکری</h3>
+                            <span class="senior-badge">SENIOR</span>
+                        </div>
+                        <div class="member-info">
+                            <div class="detail">
+                                <span class="detail-label">نقش</span>
+                                <span class="detail-value">Senior UI Engineer</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تحصیلات</span>
+                                <span class="detail-value">علوم کامپیوتر</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">دانشگاه</span>
+                                <span class="detail-value">دانشگاه شاهد</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تخصص</span>
+                                <span class="detail-value">JavaScript · CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ===================================================
+                 TEAM 03 — WORDPRESS
+                 =================================================== -->
+            <article class="team">
+                <div class="team-header">
+                    <div class="team-title-wrap">
+                        <div class="team-number">03</div>
+                        <div>
+                            <h2>تیم وردپرس و راهکارهای آماده</h2>
+                            <p>WordPress &amp; Ready Solutions</p>
+                        </div>
+                    </div>
+                    <div class="team-line"></div>
+                </div>
+
+                <div class="manager-card">
+                    <div class="manager-image">
+                        <img src="{{ url_for('static', filename='photos/member3.jpg') }}" alt="علی وزیری" />
+                    </div>
+                    <div class="person-content">
+                        <span class="person-role">مدیر تیم وردپرس</span>
+                        <h3 class="person-name">علی وزیری</h3>
+                        <div class="person-details">
+                            <div class="detail">
+                                <span class="detail-label">تحصیلات</span>
+                                <span class="detail-value">مهندسی برق</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">دانشگاه</span>
+                                <span class="detail-value">دانشگاه آزاد اسلامی</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تخصص</span>
+                                <span class="detail-value">WordPress · WooCommerce</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">سابقه</span>
+                                <span class="detail-value">3 سال طراحی و توسعه وب</span>
+                            </div>
+                        </div>
+                        <p class="manager-bio">
+                            متخصص راه‌اندازی و توسعه وب‌سایت‌های وردپرسی،
+                            فروشگاه‌های آنلاین و سیستم‌های مدیریت محتوای
+                            سفارشی.
+                        </p>
+                    </div>
+                    <a class="linkedin" href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn محمدحسین امامی">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6.5 8.5H3V21h3.5V8.5ZM4.75 3A2.05 2.05 0 1 0 4.75 7.1 2.05 2.05 0 0 0 4.75 3ZM21 13.8c0-3.77-2.01-5.53-4.69-5.53-2.15 0-3.11 1.18-3.65 2.01V8.5H9.16V21h3.5v-7.2c0-1.63.31-3.2 2.33-3.2 1.99 0 2.02 1.86 2.02 3.31V21H21v-7.2Z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="members-grid">
+                    <div class="member">
+                        <div class="member-top">
+                            <h3 class="member-name">مهدی اکبری</h3>
+                            <span class="senior-badge">SENIOR</span>
+                        </div>
+                        <div class="member-info">
+                            <div class="detail">
+                                <span class="detail-label">نقش</span>
+                                <span class="detail-value">Senior WordPress Developer</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تحصیلات</span>
+                                <span class="detail-value">مهندسی IT</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">دانشگاه</span>
+                                <span class="detail-value">دانشگاه علم و صنعت</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تخصص</span>
+                                <span class="detail-value">WordPress · PHP</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member">
+                        <div class="member-top">
+                            <h3 class="member-name">علی مرادی</h3>
+                            <span class="senior-badge">SENIOR</span>
+                        </div>
+                        <div class="member-info">
+                            <div class="detail">
+                                <span class="detail-label">نقش</span>
+                                <span class="detail-value">Senior Theme Developer</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تحصیلات</span>
+                                <span class="detail-value">حسابداری</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">دانشگاه</span>
+                                <span class="detail-value">دانشگاه شهید بهشتی</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">تخصص</span>
+                                <span class="detail-value">Themes · Elementor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+           
+
+        <footer class="footer">
+            <span class="footer-brand">ARTEK</span>
+            <span> — Technology &amp; Creative Development</span>
+        </footer>
+    </main>
+
+    <!-- ==========================================================
+         JAVASCRIPT — مدیریت تم (همانند صفحه اصلی)
+         ========================================================== -->
+    
+
+<script src="{{ url_for('static', filename='site.js') }}"></script>
+</body>
+</html>

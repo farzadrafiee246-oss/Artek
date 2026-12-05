@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="page-register">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت‌نام</title>
+    <meta name="robots" content="noindex,follow">
+    
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}">
+</head>
+<body>
+    <div class="page-shell">
+        <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="تغییر تم">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+        </button>
+
+        <div class="auth-wrap">
+            <div class="auth-card">
+                <h2>ایجاد حساب جدید</h2>
+                <p class="auth-sub">برای ساخت حساب، اطلاعات زیر را تکمیل کنید.</p>
+
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        {% for category, message in messages %}
+                            <div class="alert alert-{{ category }}">{{ message }}</div>
+                        {% endfor %}
+                    {% endif %}
+                {% endwith %}
+
+                <form class="auth-form" method="POST" action="{{ url_for('register') }}">
+                    <div class="form-field">
+                        <label for="username">نام کاربری</label>
+                        <input type="text" id="username" name="username" required minlength="3">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="phone_number">شماره تلفن</label>
+                        <input type="tel" id="phone_number" name="phone_number" required
+                               pattern="09[0-9]{9}" placeholder="09xxxxxxxxx"
+                               title="شماره تلفن باید ۱۱ رقم و با 09 شروع شود">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="password">رمز عبور</label>
+                        <input type="password" id="password" name="password" required minlength="6">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="confirm_password">تکرار رمز عبور</label>
+                        <input type="password" id="confirm_password" name="confirm_password" required minlength="6">
+                    </div>
+
+                    <button type="submit" class="button-primary">ثبت‌نام</button>
+                </form>
+
+                <p class="auth-switch">
+                    قبلاً ثبت‌نام کرده‌اید؟ <a href="{{ url_for('login') }}">وارد شوید</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    
+
+<script src="{{ url_for('static', filename='site.js') }}"></script>
+</body>
+</html>

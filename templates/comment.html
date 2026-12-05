@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت نظر</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Tahoma, sans-serif;
+            background: #f5f5f5;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .comment-container {
+            width: 100%;
+            max-width: 500px;
+            background: #fff;
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 12px;
+            color: #333;
+            font-size: 23px;
+        }
+
+        .description {
+            text-align: center;
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 9px;
+            font-size: 14px;
+            color: #444;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+            transition: 0.2s;
+            background: #fafafa;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #6f4e37;
+            background: #fff;
+        }
+
+        textarea {
+            min-height: 140px;
+            resize: vertical;
+            line-height: 1.8;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            background: #6f4e37;
+            color: white;
+            font-family: inherit;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #543a29;
+        }
+
+        @media (max-width: 480px) {
+            .comment-container {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="comment-container">
+
+        <h2>ثبت نظر و پیشنهاد</h2>
+        <p class="description">نظرات و پیشنهادات خود را با ما در میان بگذارید.</p>
+
+        <form method="POST" action="{{ url_for('comments') }}">
+
+            <div class="form-group">
+                <label for="name">نام شما</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="نام خود را وارد کنید"
+                    required
+                    maxlength="100"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="idea">نظر یا پیشنهاد شما</label>
+                <textarea
+                    id="idea"
+                    name="idea"
+                    placeholder="متن نظر خود را بنویسید..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit">ارسال نظر</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

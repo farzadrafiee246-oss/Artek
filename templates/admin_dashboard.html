@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="page-admin_dashboard">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مدیریت درخواست‌ها</title>
+    <meta name="robots" content="noindex,nofollow">
+
+    
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}">
+</head>
+
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+
+        <header class="dashboard-header">
+
+            <div class="dashboard-title">
+                <h1>درخواست‌های مشتریان</h1>
+                <p>مدیریت و مشاهده درخواست‌های ارسال‌شده از طریق سایت</p>
+            </div>
+
+            <div class="message-count">
+                تعداد درخواست‌ها:
+                {{ messages|length }}
+            </div>
+
+        </header>
+
+
+        <!-- Messages -->
+
+        <section class="messages">
+
+            {% if messages %}
+
+                {% for message in messages %}
+
+                    <article class="message-card">
+
+                        <!-- Customer -->
+
+                        <div class="message-top">
+
+                            <div class="customer-info">
+
+                                <div class="avatar">
+                                    {{ message.name[0] }}
+                                </div>
+
+                                <div>
+
+                                    <div class="customer-name">
+                                        {{ message.name }}
+                                    </div>
+
+                                    <div class="phone">
+                                        {{ message.phone_number }}
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="message-id">
+                                درخواست #{{ message.id }}
+                            </div>
+
+                        </div>
+
+
+                        <!-- Content -->
+
+                        <div class="message-content">
+
+                            <div class="content-title">
+                                متن درخواست
+                            </div>
+
+                            <div class="content-text">
+                                {{ message.content }}
+                            </div>
+
+                        </div>
+
+
+                        <!-- Footer -->
+
+                        <div class="message-footer">
+
+                            <div class="time">
+                                <strong>زمان ثبت:</strong>
+                                {{ message.time }}
+                            </div>
+
+                            <a
+                                class="call-button"
+                                href="tel:{{ message.phone_number }}"
+                            >
+                                تماس با مشتری
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                {% endfor %}
+
+            {% else %}
+
+                <div class="empty">
+
+                    <h2>هنوز درخواستی ثبت نشده است</h2>
+
+                    <p>
+                        وقتی مشتریان فرم مشاوره را ارسال کنند،
+                        درخواست‌های آن‌ها در این قسمت نمایش داده می‌شود.
+                    </p>
+
+                </div>
+
+            {% endif %}
+
+        </section>
+
+    </main>
+
+
+<script src="{{ url_for('static', filename='site.js') }}"></script>
+</body>
+
+</html>
+```

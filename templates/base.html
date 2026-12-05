@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fa" dir="rtl" class="page-base">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="آرتک استودیو؛ طراحی و توسعه وب‌سایت‌های اختصاصی برای کسب‌وکارها. نمونه‌کارها را ببینید و برای بررسی نیاز پروژه پیام بفرستید.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="{{ canonical_url }}">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:site_name" content="آرتک استودیو">
+    <meta property="og:title" content="طراحی و توسعه وب‌سایت | آرتک استودیو">
+    <meta property="og:description" content="طراحی و توسعه وب‌سایت برای کسب‌وکارها؛ مشاهده نمونه‌کارها و ارسال درخواست مشاوره.">
+    <meta property="og:url" content="{{ canonical_url }}">
+    <title>طراحی سایت و توسعه وب برای کسب‌وکارها | آرتک استودیو</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "ARTEK Studio",
+      "url": {{ canonical_url|tojson }},
+      "description": "طراحی و توسعه وب‌سایت برای کسب‌وکارها.",
+      "telephone": "+989001362720",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "جنت‌آباد شمالی، خیابان کوروش شمالی، خیابان آزادگان، کوچه نهم، پلاک ۲۳",
+        "addressLocality": "تهران",
+        "addressCountry": "IR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "ایران"
+      },
+      "availableLanguage": "Persian"
+    }
+    </script>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0b1120">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}">
+</head>
+
+<body>
+    <div class="page-shell">
+        <!-- اورب‌ها و هدر و بقیهٔ قسمت‌ها مثل قبل ... -->
+        <div class="background-orb orb-one"></div>
+        <div class="background-orb orb-two"></div>
+        <div class="background-orb orb-three"></div>
+        <div class="background-orb orb-four"></div>
+        <div class="background-orb orb-five"></div>
+
+        <header class="site-header">
+            <nav class="nav-bar site-width" aria-label="ناوبری اصلی">
+                <a href="#home" class="brand" aria-label="صفحه اصلی تیم استودیو">
+                    <span class="brand-mark"><img src="{{ url_for('static', filename='photos/logo1.png') }}" alt="icon"></span>
+                    <span>آرتک استودیو</span>
+                </a>
+                <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+                    <svg class="icon" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                    <span class="sr-only">باز کردن منو</span>
+                </button>
+                <ul id="nav-list" class="nav-list">
+                    <li><a class="nav-link is-active" href="#home" data-section="home">خانه</a></li>
+                    <li><a class="nav-link" href="#demos" data-section="demos">دمو</a></li>
+                    <li><a class="nav-link" href="#templates" data-section="templates">نمونه کار</a></li>
+                    <li><a class="nav-link" href="#team" data-section="team">واحدها</a></li>
+                    <li><a class="nav-link" href="/about" data-section="team">اعضا</a></li>
+					<li><a class="nav-link" href="/login" data-section="team">ورود</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="تغییر تم">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <a href="#contact" class="nav-cta">شروع همکاری</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Hero -->
+            <section id="home" class="hero site-width">
+                <div class="hero-grid">
+                    <div class="hero-copy reveal">
+                        <h1>طراحی سایت برای کسب‌وکارها، <span>با امضای حرفه‌ای</span> آرتک</h1>
+                        <p id="paragraphh">سایت خود را به تیم ما بسپارید تا دقیقاً مطابق نیاز و سلیقه شما طراحی و پیاده‌سازی شود. ما در طراحی رابط کاربری، توسعه فرانت‌اند و بک‌اند و ساخت قالب‌های اختصاصی تخصص داریم.</p>
+                        <div class="hero-actions">
+                            <a href="#templates" class="button-primary">مشاهده نمونه‌کارها <svg class="icon" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                            <a href="#team" class="button-secondary">با تیم آشنا شوید <svg class="icon" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></a>
+                        </div>
+                        <div class="trust-row">
+                            <span><svg class="icon" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></svg><span>طراحی اختصاصی و ماندگار</span></span>
+                            <span><svg class="icon" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></svg><span>توسعه سریع و مقیاس‌پذیر</span></span>
+                        </div>
+                    </div>
+                    <div class="hero-art reveal">
+                    <div class="hero-frame"><img fetchpriority="high" src="{{ url_for('static', filename='photos/homephoto.webp') }}" alt="دفترچه با طرح‌های وایرفریم و تلفن همراه روی میز چوبی"></div>
+                        <div class="float-panel panel-top">
+                            <svg class="icon" viewbox="0 0 24 24"><path d="m12 3-1.7 5.3L5 10l5.3 1.7L12 17l1.7-5.3L19 10l-5.3-1.7zM19 15l-.7 2.3L16 18l2.3.7L19 21l.7-2.3L22 18l-2.3-.7z"/></svg>
+                            <div><strong>طراحی با جزئیات</strong><small>مطابق سلیقه شما</small></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats -->
+            <section class="site-width reveal" aria-label="آمار تیم">
+                <div class="stats-panel">
+                    <div class="stats-grid">
+                        <div class="stat"><strong class="stat-value" data-count="20">۰</strong><span class="stat-label">پروژه موفق</span></div>
+                        <div class="stat"><strong class="stat-value" data-count="4">۰</strong><span class="stat-label">سال تجربه</span></div>
+                        <div class="stat"><strong class="stat-value" data-count="95">۰</strong><span class="stat-label">رضایت مشتریان</span></div>
+                        <div class="stat"><strong class="stat-value" data-count="12">۰</strong><span class="stat-label">عضو متخصص</span></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Demos -->
+            <section id="demos" class="section">
+                <div class="site-width">
+                    <div class="section-head reveal"><h2>ویترین مهارت ها</h2><p>دمو حرفه ای  با امکان شخصی‌سازی،دقیقا مطابق سلیقه شما</p></div>
+                    <div class="template-grid">
+                        <article class="template-card reveal">
+                            <div class="template-image"><img loading="lazy" src="{{ url_for('static', filename='photos/kahkeshan.webp') }}" alt="کهکشان و آسمان پرستاره"></div>
+                            <div class="template-content"><h3>قالب کهکشان</h3><p>برای برندهای خلاق و پروژه‌هایی که می‌خواهند از اولین نگاه، متفاوت باشند.</p><a href="/example2" class="text-action" target="_blank">مشاهده دمو <svg class="icon" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></a></div>
+                        </article>
+                        <article class="template-card reveal">
+                            <div class="template-image"><img loading="lazy" src="{{ url_for('static', filename='photos/shopp1.webp') }}" alt="جعبه هدیه و نشان تخفیف فروشگاه"></div>
+                            <div class="template-content"><h3>قالب فروشگاهی</h3><p>ساده، سریع و کاربردی؛ مناسب فروشگاه‌های مدرن با تمرکز بر تبدیل بازدیدکننده به مشتری.</p><a href="/example3" class="text-action" target="_blank">مشاهده دمو <svg class="icon" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></a></div>
+                        </article>
+                        <article class="template-card reveal">
+                          <div>
+                            <div class="template-image"><img loading="lazy" src="{{ url_for('static', filename='photos/hakham.webp') }}" alt="فضای معماری هخامنشی"></div>
+                            <div class="template-content"><h3>قالب هخامنشی</h3><p>ترکیبی الهام‌گرفته از اصالت شرقی و طراحی معاصر برای روایت‌های برند خاص.</p><a href="/example4" class="text-action" target="_blank">مشاهده دمو <svg class="icon" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></a></div>
+                          </div>
+                        </article>
+                        <article class="template-card reveal">
+                          <div>
+                            <div class="template-image"><img loading="lazy" src="{{ url_for('static', filename='photos/restaurant.webp') }}" alt="قالب رستوران"></div>
+                            <div class="template-content"><h3>قالب رستوران</h3><p>وبسایتی مدرن و مناسب برای کافه و رستوران ها.</p><a href="/example5" class="text-action" target="_blank">مشاهده دمو <svg class="icon" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></a></div>
+                         </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+                        <!-- ===== بخش نمونه کار ===== -->
+            <section id="templates" class="section">
+                <div class="site-width">
+                    <div class="section-head reveal">
+                        
+                        <h2>نمونه کارها</h2>
+                        <p>پروژه‌هایی که با وسواس در جزئیات، برای مشتریان طراحی و اجرا کرده‌ایم.</p>
+                    </div>
+
+                    <div class="card-grid">
+                        <article class="showcase-card reveal active">
+                            <div class="card-image">
+                               
+                                <img loading="lazy" src="{{ url_for('static', filename='photos/rehanna.webp') }}" alt="خانه گل ریحانا">
+                            </div>
+                            <div class="card-body">
+                                <h3>خانه گل ریحانا</h3>
+                                <p></p>
+                                <a href="https://rehanna.ir" target="_blank" class="text-action">مشاهده این نمونه کار </a>
+                            </div>
+                        </article>
+
+                        <article class="showcase-card reveal">
+                            <div class="card-image">
+                               <img loading="lazy" src="{{ url_for('static', filename='photos/parto.webp') }}" alt="فروشگاه پرتو">
+                                
+                                
+                            </div>
+                            <div class="card-body">
+                                <h3>
+                                  فروشگاه پرتو  
+                                </h3>
+                                 <a href="https://partoshine.ir" target="_blank" class="text-action">مشاهده این نمونه کار </a>
+                            </div>
+                        </article>
+
+                        <article class="showcase-card reveal">
+                            <div class="card-image">
+                                <img loading="lazy" src="{{ url_for('static', filename='photos/accessory.webp') }}" alt="اکسسوری آرمیتاژ">
+                                
+                            </div>
+                            <div class="card-body">
+                                <h3>اکسسوری آرمیتاژ</h3>
+                                
+                                 <a href="https://armitajgallery.ir" target="_blank" class="text-action">مشاهده این نمونه کار </a>
+                            </div>
+                        </article>
+
+                        <article class="showcase-card reveal">
+                            <div class="card-image">
+                                <img loading="lazy" src="{{ url_for('static', filename='photos/zhestmode.webp') }}" alt="فروشگاه ژست مد">
+                                
+                            </div>
+                            <div class="card-body">
+                                <h3>پوشاک ژست مد</h3>
+                                
+                                 <a href="https://zhestmode.com" target="_blank" class="text-action">مشاهده این نمونه کار </a>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team -->
+            <section id="team" class="section">
+                <div class="site-width">
+                    <div class="section-head reveal"><h2>گروه برنامه نویسی آرتک</h2><p>تخصص‌های مکمل، ارتباط شفاف و وسواس در جزئیات؛ این‌گونه پروژه‌ها را به نتیجه می‌رسانیم.</p></div>
+                    <div class="team-grid" id="teamGrid">
+                        <article class="team-card active" data-index="0">
+                            <div class="avatar-wrap"><img loading="lazy" src="{{ url_for('static', filename='photos/htmllogo.png') }}" alt="نشان HTML5"></div>
+                            <h3>فرانت اند و تجربه بصری</h3>
+                            <span class="team-role">طراحان رابط و توسعه‌دهنده فرانت‌اند</span>
+                            <p class="team-bio">طراحی رابط کاربری گرافیکی و خلق تجربه بصری اختصاصی.</p>
+                            <div class="social-row"><a href="/about" class="social-icon" aria-label="ارتباط با محمدمتین"><svg class="icon" viewbox="0 0 24 24"><path d="M16 8a6 6 0 0 1 3 5.2V20h-3v-6.4c0-1.5-.5-2.6-1.9-2.6-1.6 0-2.1 1.2-2.1 2.7V20H9v-9h3v1.2A4 4 0 0 1 16 8zM5 10h3v10H5zM6.5 4.5a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4z"/></svg></a></div>
+                        </article>
+                        <article class="team-card" data-index="1">
+                            <div class="avatar-wrap"><img loading="lazy" src="{{ url_for('static', filename='photos/pylogo.png') }}" alt="نشان Python"></div>
+                            <h3>زیرساخت و سمت سرور</h3>
+                            <span class="team-role">توسعه دهندگان زیرساخت و امنیت</span>
+                            <p class="team-bio">متمرکز بر ساخت زیرساخت‌هایی امن، سریع و آماده برای رشد کسب‌وکار.</p>
+                            <div class="social-row"><a href="/about" class="social-icon" aria-label="ارتباط با فرزاد"><svg class="icon" viewbox="0 0 24 24"><path d="M16 8a6 6 0 0 1 3 5.2V20h-3v-6.4c0-1.5-.5-2.6-1.9-2.6-1.6 0-2.1 1.2-2.1 2.7V20H9v-9h3v1.2A4 4 0 0 1 16 8zM5 10h3v10H5zM6.5 4.5a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4z"/></svg></a></div>
+                        </article>
+                        <article class="team-card" data-index="1">
+                            <div class="avatar-wrap"><img loading="lazy" src="{{ url_for('static', filename='photos/wplogo.jpg') }}" alt="نشان WordPress"></div>
+                            <h3>سایت های قالب آماده</h3>
+                            <span class="team-role">متخصصان وردپرس و PHP</span>
+                            <p class="team-bio">طراحی سایت های سریع، سبک و کاربردی در زمان کوتاه.</p>
+                            <div class="social-row"><a href="/about" class="social-icon" aria-label="ارتباط با فرزاد"><svg class="icon" viewbox="0 0 24 24"><path d="M16 8a6 6 0 0 1 3 5.2V20h-3v-6.4c0-1.5-.5-2.6-1.9-2.6-1.6 0-2.1 1.2-2.1 2.7V20H9v-9h3v1.2A4 4 0 0 1 16 8zM5 10h3v10H5zM6.5 4.5a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4z"/></svg></a></div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+           
+            <!-- FAQ -->
+            <section class="section">
+                <div class="site-width">
+                    <div class="section-head reveal"><h2>سوالات متداول</h2></div>
+                    <div class="faq-layout reveal">
+                        <article class="faq-item">
+                            <button class="faq-question" type="button" aria-expanded="false"><span>طراحی یک وب‌سایت معمولاً چقدر زمان می‌برد؟</span><svg class="icon" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+                            <div class="faq-answer"><div><p>بسته به گستردگی پروژه، معمولاً بین دو تا هشت هفته. پیش از شروع، یک مسیر زمانی شفاف و مرحله‌به‌مرحله با شما هماهنگ می‌کنیم.</p></div></div>
+                        </article>
+                        <article class="faq-item">
+                            <button class="faq-question" type="button" aria-expanded="false"><span>آیا پس از تحویل سایت نیز پشتیبانی دارید؟</span><svg class="icon" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+                            <div class="faq-answer"><div><p>بله. پس از تحویل، همراه شما هستیم تا عملکرد سایت پایدار بماند و برای توسعه‌های آینده نیز برنامه‌ریزی کنیم.</p></div></div>
+                        </article>
+                        <article class="faq-item">
+                            <button class="faq-question" type="button" aria-expanded="false"><span>آیا امکان استفاده از قالب آماده با طراحی اختصاصی وجود دارد؟</span><svg class="icon" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+                            <div class="faq-answer"><div><p>حتماً. قالب‌های منتخب ما می‌توانند متناسب با هویت بصری، محتوا و نیازهای عملکردی برند شما شخصی‌سازی شوند.</p></div></div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact" class="section">
+                <div class="site-width reveal">
+                    <div class="contact-panel">
+                        <aside class="contact-info">
+                            <h2>مشاوره و سفارش وبسایت</h2>
+                            <p>برای دریافت مشاوره و سفارش وبسایت ویژگی هایی کلی از سایت مد نظرتون رو ارسال کنید، کارشناسان ما تا 48 ساعت آینده با شما تماس خواهند گرفت.</p>
+                            <div class="contact-list">
+                                <div class="contact-item"><svg class="icon" viewbox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>artekstudio@gmail.com</span></div>
+                                <div class="contact-item"><svg class="icon" viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.8 9.5a16 16 0 0 0 6.7 6.7l1.2-1.2a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2z"/></svg><span><a href="tel:+989001362720">09001362720</a></span></div>
+                                <div class="contact-item"><svg class="icon" viewbox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></svg><span>artekstudio@</span></div>
+                                <div class="contact-item"><svg class="icon" viewbox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2"/></svg><span>تهران، جنت‌آباد شمالی، خیابان کوروش شمالی، خیابان آزادگان، کوچه نهم، پلاک ۲۳</span></div>
+                            </div>
+                        </aside>
+                        <form id="contact-form" class="contact-form" method="POST" action="{{ url_for('home') }}">
+                            <div class="form-field"><label for="name"></label><input id="name" name="name" type="text" required placeholder="نام و نام خانوادگی"></div>
+                            <div class="form-field"><label for="phone_number"></label><input id="phone_number" name="phone_number" type="tel" required placeholder="شماره تلفن"></div>
+                            <div class="form-field full"><label for="content"></label><textarea id="content" name="content" rows="4" required placeholder="اینجا توضیحاتی کلی از وبسایت مورد نظرتون رو بنویسید..."></textarea></div>
+                            <button class="button-primary" type="submit">ارسال پیام <svg class="icon" viewbox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></svg></button>
+                            <p id="form-status" class="form-status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer site-width">
+            <div class="footer-inner">
+                <span>© ۲۰۲۶ ARTEK Studio — تمامی حقوق محفوظ است.</span>
+                <div class="footer-social">
+                    <a href="#contact" class="social-icon" aria-label="تلگرام"><svg class="icon" viewbox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></svg></a>
+                    <a href="/about" class="social-icon" aria-label="لینکدین"><svg class="icon" viewbox="0 0 24 24"><path d="M16 8a6 6 0 0 1 3 5.2V20h-3v-6.4c0-1.5-.5-2.6-1.9-2.6-1.6 0-2.1 1.2-2.1 2.7V20H9v-9h3v1.2A4 4 0 0 1 16 8zM5 10h3v10H5zM6.5 4.5a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4z"/></svg></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div id="cursor-glow"></div>
+    <button id="scroll-top" class="scroll-top" type="button" aria-label="بازگشت به بالا"><svg class="icon" viewbox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg></button>
+
+    
+
+<script src="{{ url_for('static', filename='site.js') }}"></script>
+</body>
+
+</html>

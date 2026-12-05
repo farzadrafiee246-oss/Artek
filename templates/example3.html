@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11110f">
+<title>گالری پالادیوم | عطرهای ناب و ماندگار</title>
+<meta name="robots" content="noindex,follow">
+    <link rel="icon" type="image/webp" href="{{ url_for('static', filename='photos/logo1.webp') }}">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+
+    <style>
+        :root {
+            --ink: #171714;
+            --ink-soft: #5f5c55;
+            --paper: #f5f2eb;
+            --paper-2: #ebe6dc;
+            --white: #fffdf8;
+            --accent: #b28a58;
+            --accent-dark: #80603c;
+            --line: rgba(23, 23, 20, .12);
+            --shadow: 0 24px 70px rgba(25, 22, 17, .10);
+            --radius-lg: 28px;
+            --radius-md: 18px;
+            --container: 1240px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at 85% 8%, rgba(178, 138, 88, .10), transparent 28rem),
+                var(--paper);
+            color: var(--ink);
+            font-family: "Vazir", Tahoma, sans-serif;
+            line-height: 1.7;
+        }
+
+        body.is-locked {
+            overflow: hidden;
+        }
+
+        button, a, input {
+            font: inherit;
+        }
+
+        button, a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        .container {
+            width: min(var(--container), calc(100% - 40px));
+            margin-inline: auto;
+        }
+
+        /* Header */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(245, 242, 235, .86);
+            border-bottom: 1px solid var(--line);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .header-inner {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 28px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 13px;
+            min-width: max-content;
+        }
+
+        .brand-mark {
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(178, 138, 88, .55);
+            color: var(--accent-dark);
+            font-family: Georgia, serif;
+            font-size: 19px;
+            transform: rotate(45deg);
+        }
+
+        .brand-mark span {
+            transform: rotate(-45deg);
+        }
+
+        .brand-copy {
+            display: grid;
+            gap: 0;
+        }
+
+        .brand-name {
+            font-size: 1.12rem;
+            font-weight: 800;
+            letter-spacing: -.3px;
+        }
+
+        .brand-tagline {
+            color: var(--ink-soft);
+            font-size: .69rem;
+            letter-spacing: 1.5px;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-link {
+            position: relative;
+            padding: 9px 14px;
+            color: var(--ink-soft);
+            font-size: .92rem;
+            transition: color .25s ease;
+        }
+
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            right: 14px;
+            bottom: 3px;
+            width: 0;
+            height: 1px;
+            background: var(--accent);
+            transition: width .25s ease;
+        }
+
+        .nav-link:hover,
+        .nav-link:focus-visible {
+            color: var(--ink);
+        }
+
+        .nav-link:hover::after,
+        .nav-link:focus-visible::after {
+            width: calc(100% - 28px);
+        }
+
+        .nav-cta {
+            margin-right: 8px;
+            border: 1px solid rgba(178, 138, 88, .55);
+            border-radius: 999px;
+            padding-inline: 18px;
+            color: var(--ink);
+        }
+
+        .nav-cta::after {
+            display: none;
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            overflow: hidden;
+            padding: 76px 0 54px;
+        }
+
+        .hero::before {
+            content: "PALLADIUM";
+            position: absolute;
+            left: -15px;
+            top: 12px;
+            color: rgba(23, 23, 20, .035);
+            font: 900 clamp(80px, 14vw, 190px)/1 Georgia, serif;
+            letter-spacing: .08em;
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--accent-dark);
+            font-size: .78rem;
+            font-weight: 700;
+            letter-spacing: 1.4px;
+            margin-bottom: 18px;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 34px;
+            height: 1px;
+            background: var(--accent);
+        }
+
+        .hero h1 {
+            max-width: 720px;
+            font-size: clamp(2.6rem, 5.3vw, 5.35rem);
+            line-height: 1.12;
+            letter-spacing: -2.4px;
+            font-weight: 800;
+        }
+
+        .hero h1 em {
+            color: var(--accent-dark);
+            font-family: Georgia, serif;
+            font-style: normal;
+            font-weight: 500;
+        }
+
+        .hero-description {
+            max-width: 590px;
+            margin-top: 22px;
+            color: var(--ink-soft);
+            font-size: 1.02rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 31px;
+        }
+
+        .btn {
+            min-height: 48px;
+            border: 1px solid transparent;
+            border-radius: 999px;
+            padding: 0 22px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            cursor: pointer;
+            transition: transform .25s ease, background .25s ease, border-color .25s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: var(--ink);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: #2c2c27;
+        }
+
+        .btn-secondary {
+            border-color: var(--line);
+            background: rgba(255,255,255,.38);
+        }
+
+        .btn-secondary:hover {
+            border-color: rgba(178, 138, 88, .6);
+        }
+
+        .hero-art {
+            position: relative;
+            min-height: 410px;
+            display: grid;
+            place-items: center;
+        }
+
+        .hero-art::before {
+            content: "";
+            position: absolute;
+            width: min(390px, 85%);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            border: 1px solid rgba(178, 138, 88, .28);
+        }
+
+        .hero-bottle {
+            position: relative;
+            width: 150px;
+            height: 275px;
+            border-radius: 32px 32px 26px 26px;
+            background:
+                linear-gradient(90deg, rgba(255,255,255,.26), transparent 26%, rgba(0,0,0,.10)),
+                linear-gradient(160deg, #24231e, #0e0e0c);
+            box-shadow: 20px 28px 55px rgba(0,0,0,.23);
+            transform: rotate(-7deg);
+        }
+
+        .hero-bottle::before {
+            content: "";
+            position: absolute;
+            width: 76px;
+            height: 45px;
+            top: -40px;
+            right: 37px;
+            border-radius: 9px 9px 4px 4px;
+            background: #181814;
+        }
+
+        .hero-bottle::after {
+            content: "P";
+            position: absolute;
+            inset: 78px 20px auto;
+            height: 112px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(220, 190, 145, .55);
+            color: #d5b783;
+            font: 42px Georgia, serif;
+        }
+
+        .hero-note {
+            position: absolute;
+            bottom: 15px;
+            left: 3%;
+            max-width: 220px;
+            padding: 14px 17px;
+            background: rgba(255,253,248,.78);
+            border: 1px solid var(--line);
+            backdrop-filter: blur(12px);
+            font-size: .76rem;
+            color: var(--ink-soft);
+        }
+
+        /* Products */
+        .catalog {
+            padding: 28px 0 88px;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(1.65rem, 3vw, 2.35rem);
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .section-heading p {
+            color: var(--ink-soft);
+            font-size: .88rem;
+            max-width: 430px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .product-card {
+            position: relative;
+            overflow: hidden;
+            background: rgba(255,253,248,.74);
+            border: 1px solid var(--line);
+            transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            transform: translateY(-7px);
+            border-color: rgba(178, 138, 88, .48);
+            box-shadow: var(--shadow);
+        }
+
+        .product-image {
+            position: relative;
+            aspect-ratio: 4 / 4.7;
+            overflow: hidden;
+            background: var(--paper-2);
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform .55s cubic-bezier(.2,.7,.2,1);
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.045);
+        }
+
+        .product-number {
+            position: absolute;
+            top: 13px;
+            right: 13px;
+            z-index: 2;
+            width: 34px;
+            height: 34px;
+            display: grid;
+            place-items: center;
+            background: rgba(255,253,248,.84);
+            border: 1px solid rgba(23,23,20,.10);
+            font-size: .72rem;
+            color: var(--ink-soft);
+            backdrop-filter: blur(10px);
+        }
+
+        .product-content {
+            padding: 18px 17px 17px;
+        }
+
+        .product-brand {
+            color: var(--accent-dark);
+            font-size: .72rem;
+            letter-spacing: .8px;
+            margin-bottom: 4px;
+        }
+
+        .product-title {
+            font-size: 1.02rem;
+            line-height: 1.5;
+            font-weight: 800;
+            min-height: 48px;
+        }
+
+        .product-description {
+            color: var(--ink-soft);
+            font-size: .79rem;
+            line-height: 1.8;
+            margin-top: 8px;
+            min-height: 57px;
+        }
+
+        .product-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 15px;
+            padding-top: 13px;
+            border-top: 1px solid var(--line);
+        }
+
+        .product-price {
+            direction: rtl;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 5px;
+            font-weight: 800;
+            font-size: .92rem;
+        }
+
+        .currency {
+            color: var(--ink-soft);
+            font-size: .67rem;
+            font-weight: 500;
+        }
+
+        .product-btn {
+            width: 39px;
+            height: 39px;
+            border: 1px solid var(--line);
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: transparent;
+            color: var(--ink);
+            cursor: pointer;
+            transition: background .25s ease, color .25s ease, border-color .25s ease;
+        }
+
+        .product-btn:hover {
+            background: var(--ink);
+            color: var(--white);
+            border-color: var(--ink);
+        }
+
+        /* Detail view */
+        .detail-view {
+            display: none;
+            padding: 48px 0 90px;
+        }
+
+        .detail-view.is-visible {
+            display: block;
+            animation: reveal .45s ease both;
+        }
+
+        @keyframes reveal {
+            from { opacity: 0; transform: translateY(18px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .detail-shell {
+            display: grid;
+            grid-template-columns: .92fr 1.08fr;
+            gap: 58px;
+            align-items: start;
+        }
+
+        .detail-media {
+            position: sticky;
+            top: 110px;
+            overflow: hidden;
+            background: var(--paper-2);
+            border: 1px solid var(--line);
+        }
+
+        .detail-media img {
+            width: 100%;
+            aspect-ratio: 1 / 1.1;
+            object-fit: cover;
+            display: block;
+        }
+
+        .detail-copy {
+            padding-top: 10px;
+        }
+
+        .detail-back {
+            border: 0;
+            background: transparent;
+            color: var(--ink-soft);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            padding: 8px 0;
+            margin-bottom: 40px;
+            transition: color .2s ease;
+        }
+
+        .detail-back:hover {
+            color: var(--ink);
+        }
+
+        .detail-brand {
+            color: var(--accent-dark);
+            font-size: .8rem;
+            letter-spacing: 1px;
+        }
+
+        .detail-title {
+            font-size: clamp(2rem, 4vw, 3.6rem);
+            line-height: 1.18;
+            letter-spacing: -1.5px;
+            margin-top: 8px;
+        }
+
+        .detail-price {
+            margin-top: 20px;
+            font-size: 1.25rem;
+            font-weight: 800;
+        }
+
+        .detail-section {
+            border-top: 1px solid var(--line);
+            margin-top: 28px;
+            padding-top: 22px;
+        }
+
+        .detail-section h3 {
+            font-size: .9rem;
+            margin-bottom: 8px;
+        }
+
+        .detail-section p {
+            color: var(--ink-soft);
+            font-size: .95rem;
+            line-height: 2;
+        }
+
+        .detail-actions {
+            margin-top: 30px;
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: var(--ink);
+            color: #eee9df;
+            padding: 60px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr repeat(3, 1fr);
+            gap: 45px;
+        }
+
+        .footer-brand {
+            max-width: 290px;
+        }
+
+        .footer-brand h2 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .footer-brand p,
+        .footer-list {
+            color: #aaa69c;
+            font-size: .78rem;
+        }
+
+        .footer-heading {
+            font-size: .85rem;
+            color: #d7bd96;
+            margin-bottom: 15px;
+        }
+
+        .footer-list {
+            list-style: none;
+            display: grid;
+            gap: 8px;
+        }
+
+        .footer-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .footer-list i {
+            color: #b28a58;
+            margin-top: 5px;
+            width: 15px;
+        }
+
+        .footer-bottom {
+            margin-top: 50px;
+            padding-top: 17px;
+            border-top: 1px solid rgba(255,255,255,.10);
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            color: #77736b;
+            font-size: .68rem;
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            z-index: 100;
+            max-width: min(360px, calc(100% - 44px));
+            padding: 14px 17px;
+            background: var(--ink);
+            color: var(--white);
+            border: 1px solid rgba(255,255,255,.10);
+            box-shadow: 0 18px 45px rgba(0,0,0,.22);
+            opacity: 0;
+            transform: translateY(15px);
+            pointer-events: none;
+            transition: opacity .25s ease, transform .25s ease;
+            font-size: .8rem;
+        }
+
+        .toast.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Focus */
+        :focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        /* Responsive */
+        @media (max-width: 1050px) {
+            .products-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+
+            .hero-grid {
+                gap: 40px;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 780px) {
+            .header-inner {
+                min-height: 74px;
+            }
+
+            .nav-link {
+                padding-inline: 8px;
+                font-size: .82rem;
+            }
+
+            .nav-link::after {
+                right: 8px;
+            }
+
+            .hero {
+                padding-top: 45px;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-art {
+                min-height: 310px;
+                order: -1;
+            }
+
+            .hero-bottle {
+                width: 115px;
+                height: 215px;
+            }
+
+            .hero-bottle::before {
+                width: 60px;
+                height: 35px;
+                right: 27px;
+                top: -31px;
+            }
+
+            .hero-bottle::after {
+                inset: 58px 16px auto;
+                height: 88px;
+                font-size: 32px;
+            }
+
+            .hero-note {
+                bottom: 0;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .detail-shell {
+                grid-template-columns: 1fr;
+                gap: 28px;
+            }
+
+            .detail-media {
+                position: static;
+            }
+
+            .detail-copy {
+                padding-top: 0;
+            }
+
+            .detail-back {
+                margin-bottom: 20px;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .container {
+                width: min(var(--container), calc(100% - 28px));
+            }
+
+            .header-inner {
+                flex-wrap: wrap;
+                padding: 12px 0;
+                gap: 12px;
+            }
+
+            .nav {
+                width: 100%;
+                justify-content: space-between;
+                order: 3;
+            }
+
+            .nav-cta {
+                margin-right: 0;
+            }
+
+            .brand-tagline {
+                display: none;
+            }
+
+            .hero h1 {
+                letter-spacing: -1.2px;
+            }
+
+            .hero-description {
+                font-size: .9rem;
+            }
+
+            .section-heading {
+                display: block;
+            }
+
+            .section-heading p {
+                margin-top: 8px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .product-image {
+                aspect-ratio: 1 / 1.08;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-bottom {
+                display: block;
+            }
+
+            .footer-bottom span + span {
+                display: block;
+                margin-top: 7px;
+            }
+
+            .toast {
+                right: 14px;
+                bottom: 14px;
+                max-width: calc(100% - 28px);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *, *::before, *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="#" onclick="goHome(); return false;" aria-label="گالری پالادیوم">
+            <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+            <span class="brand-copy">
+                <span class="brand-name">گالری پالادیوم</span>
+                <span class="brand-tagline">عطرهای ناب و ماندگار</span>
+            </span>
+        </a>
+
+        <nav class="nav" aria-label="ناوبری اصلی">
+            <a class="nav-link" href="#" onclick="goHome(); return false;">خانه</a>
+            <a class="nav-link" href="#catalog" onclick="goHome();">عطرها</a>
+            <a class="nav-link nav-cta" href="#contact" onclick="scrollToFooter(event)">ارتباط با ما</a>
+        </nav>
+    </div>
+</header>
+
+<main id="mainContent">
+    <section class="hero" aria-labelledby="heroTitle">
+        <div class="container hero-grid">
+            <div>
+                <span class="eyebrow">PA L L A D I U M · PERFUME GALLERY</span>
+                <h1 id="heroTitle">رایحه‌ای که<br><em>امضای شماست.</em></h1>
+                <p class="hero-description">
+                    مجموعه‌ای منتخب از عطرهای ماندگار؛ برای کسانی که جزئیات را می‌بینند،
+                    کیفیت را می‌شناسند و رایحه را بخشی از شخصیت خود می‌دانند.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#catalog">مشاهده مجموعه <i class="fas fa-arrow-left" aria-hidden="true"></i></a>
+                    <a class="btn btn-secondary" href="#contact" onclick="scrollToFooter(event)">مشاوره خرید</a>
+                </div>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <div class="hero-bottle"></div>
+                <div class="hero-note">هر رایحه، یک خاطره. هر انتخاب، یک امضا.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalogTitle">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">THE COLLECTION</span>
+                    <h2 id="catalogTitle">انتخاب‌های گالری پالادیوم</h2>
+                </div>
+                <p>دوازده رایحه برای سلیقه‌های متفاوت؛ از ترکیب‌های خنک و روزمره تا عطرهای عمیق و رسمی.</p>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card" onclick="showDetail(1)" tabindex="0" onkeydown="cardKey(event, 1)">
+                    <div class="product-image">
+                        <span class="product-number">۰۱</span>
+                        <img src="{{ url_for('static', filename='photos/burberry.jpg') }}" alt="ادوپرفیوم بربری" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">BURBERRY</div>
+                        <h3 class="product-title">ادوپرفیوم بربری</h3>
+                        <p class="product-description">عطری گرم و چوبی با رایحه دارچین و چرم، مناسب مجالس رسمی و شب‌های خاص.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۹,۵۰۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده ادوپرفیوم بربری" onclick="event.stopPropagation(); showDetail(1)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(2)" tabindex="0" onkeydown="cardKey(event, 2)">
+                    <div class="product-image">
+                        <span class="product-number">۰۲</span>
+                        <img src="{{ url_for('static', filename='photos/giorgio.jpg') }}" alt="جورجیو آرمانی آکوا دی جیو" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">GIORGIO ARMANI</div>
+                        <h3 class="product-title">جورجیو آرمانی آکوا دی جیو</h3>
+                        <p class="product-description">رایحه‌ای تازه و دریایی با نت‌های مرکبات و کهربا؛ شفاف، خنک و پرانرژی.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۸,۷۰۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده آکوا دی جیو" onclick="event.stopPropagation(); showDetail(2)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(3)" tabindex="0" onkeydown="cardKey(event, 3)">
+                    <div class="product-image">
+                        <span class="product-number">۰۳</span>
+                        <img src="{{ url_for('static', filename='photos/dior.jpg') }}" alt="میس دیور بلومینگ بوکه" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">DIOR</div>
+                        <h3 class="product-title">میس دیور بلومینگ بوکه</h3>
+                        <p class="product-description">رایحه‌ای لطیف و گل‌دار با نت‌های یاس، گل صدتایی و گل‌های بهاری.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۷,۲۰۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده میس دیور" onclick="event.stopPropagation(); showDetail(3)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(4)" tabindex="0" onkeydown="cardKey(event, 4)">
+                    <div class="product-image">
+                        <span class="product-number">۰۴</span>
+                        <img src="{{ url_for('static', filename='photos/creed.jpg') }}" alt="کرید اونتوس" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">CREED</div>
+                        <h3 class="product-title">کرید اونتوس</h3>
+                        <p class="product-description">ترکیبی شاخص از آناناس، چرم و چوب صندل با حضوری قدرتمند و متمایز.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۱۲,۰۰۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده کرید اونتوس" onclick="event.stopPropagation(); showDetail(4)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(5)" tabindex="0" onkeydown="cardKey(event, 5)">
+                    <div class="product-image">
+                        <span class="product-number">۰۵</span>
+                        <img src="{{ url_for('static', filename='photos/coco.jpg') }}" alt="شنل کوکو مادمازل" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">CHANEL</div>
+                        <h3 class="product-title">شنل کوکو مادمازل</h3>
+                        <p class="product-description">عطری کلاسیک و ماندگار با گل سرخ، یاس و مشک؛ ظریف، شیک و زنانه.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۱۶,۹۵۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده کوکو مادمازل" onclick="event.stopPropagation(); showDetail(5)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(6)" tabindex="0" onkeydown="cardKey(event, 6)">
+                    <div class="product-image">
+                        <span class="product-number">۰۶</span>
+                        <img src="{{ url_for('static', filename='photos/bvlgari.jpg') }}" alt="بولگاری بی ال وی" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">BVLGARI</div>
+                        <h3 class="product-title">بولگاری بی ال وی</h3>
+                        <p class="product-description">رایحه‌ای گرم و تند با نت‌های چای سیاه، چوب و کهربا؛ آرام و بااعتمادبه‌نفس.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۶,۹۰۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده بولگاری بی ال وی" onclick="event.stopPropagation(); showDetail(6)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(7)" tabindex="0" onkeydown="cardKey(event, 7)">
+                    <div class="product-image">
+                        <span class="product-number">۰۷</span>
+                        <img src="{{ url_for('static', filename='photos/dolce.jpg') }}" alt="دلچه گابانا لایت بلو" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">DOLCE & GABBANA</div>
+                        <h3 class="product-title">دلچه گابانا لایت بلو</h3>
+                        <p class="product-description">رایحه‌ای نشاط‌آور و تازه، مناسب روزهای گرم و لحظاتی که انرژی بیشتری می‌خواهید.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۱۷,۴۰۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده لایت بلو" onclick="event.stopPropagation(); showDetail(7)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(8)" tabindex="0" onkeydown="cardKey(event, 8)">
+                    <div class="product-image">
+                        <span class="product-number">۰۸</span>
+                        <img src="{{ url_for('static', filename='photos/calvin.webp') }}" alt="سی کی وان" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">CALVIN KLEIN</div>
+                        <h3 class="product-title">سی کی وان</h3>
+                        <p class="product-description">عطری خنک و شیرین با حس تازه و جوان‌پسند برای استفاده روزمره و همه‌جا.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۱۴,۸۰۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده سی کی وان" onclick="event.stopPropagation(); showDetail(8)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(9)" tabindex="0" onkeydown="cardKey(event, 9)">
+                    <div class="product-image">
+                        <span class="product-number">۰۹</span>
+                        <img src="{{ url_for('static', filename='photos/givenchy.jpg') }}" alt="جیوانچی اینسنس اولترامارین" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">GIVENCHY</div>
+                        <h3 class="product-title">جیوانچی اینسنس اولترامارین</h3>
+                        <p class="product-description">رایحه‌ای کلاسیک، خنک و تلخ برای آقایانی که انتخابی متمایز و خاص می‌پسندند.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۹,۱۰۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده جیوانچی" onclick="event.stopPropagation(); showDetail(9)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(10)" tabindex="0" onkeydown="cardKey(event, 10)">
+                    <div class="product-image">
+                        <span class="product-number">۱۰</span>
+                        <img src="{{ url_for('static', filename='photos/gucci.jpg') }}" alt="گوچی بلوم" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">GUCCI</div>
+                        <h3 class="product-title">گوچی بلوم</h3>
+                        <p class="product-description">عطری ملایم و شیرین با ساختاری گل‌دار و زنانه و حضوری ماندگار.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۱۱,۶۰۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده گوچی بلوم" onclick="event.stopPropagation(); showDetail(10)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(11)" tabindex="0" onkeydown="cardKey(event, 11)">
+                    <div class="product-image">
+                        <span class="product-number">۱۱</span>
+                        <img src="{{ url_for('static', filename='photos/mont.jpg') }}" alt="مونت بلنک استار والکر" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">MONT BLANC</div>
+                        <h3 class="product-title">مونت بلنک استار والکر</h3>
+                        <p class="product-description">رایحه‌ای تند و تلخ با شخصیت مردانه و جذاب برای استفاده روزمره.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۸,۵۵۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده استار والکر" onclick="event.stopPropagation(); showDetail(11)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" onclick="showDetail(12)" tabindex="0" onkeydown="cardKey(event, 12)">
+                    <div class="product-image">
+                        <span class="product-number">۱۲</span>
+                        <img src="{{ url_for('static', filename='photos/paco.jpg') }}" alt="پاکو رابان وان میلیون" loading="lazy">
+                    </div>
+                    <div class="product-content">
+                        <div class="product-brand">PACO RABANNE</div>
+                        <h3 class="product-title">پاکو رابان وان میلیون</h3>
+                        <p class="product-description">رایحه‌ای تند و تلخ با شخصیت جذاب و ماندگار و شیشه‌ای طلایی و خاص.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><span>۱۷,۸۵۰,۰۰۰</span><span class="currency">تومان</span></div>
+                            <button class="product-btn" aria-label="مشاهده وان میلیون" onclick="event.stopPropagation(); showDetail(12)"><i class="fas fa-arrow-left"></i></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="detail-view" id="detailPage" aria-live="polite">
+        <div class="container">
+            <div class="detail-shell">
+                <div class="detail-media">
+                    <img id="detailImage" src="" alt="">
+                </div>
+                <div class="detail-copy">
+                    <button class="detail-back" type="button" onclick="closeDetail()">
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        بازگشت به مجموعه
+                    </button>
+                    <div class="detail-brand" id="detailBrand"></div>
+                    <h2 class="detail-title" id="detailTitle"></h2>
+                    <div class="detail-price" id="detailPrice"></div>
+
+                    <div class="detail-section">
+                        <h3>درباره رایحه</h3>
+                        <p id="detailDescription"></p>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3>نت‌های عطر</h3>
+                        <p id="detailNotes"></p>
+                    </div>
+
+                    <div class="detail-actions">
+                        <button class="btn btn-primary" type="button" onclick="addToCart()">
+                            <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+                            افزودن به سبد خرید
+                        </button>
+                        <button class="btn btn-secondary" type="button" onclick="scrollToFooter()">
+                            مشاوره خرید
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer" id="contact">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2>گالری پالادیوم</h2>
+                <p>انتخابی دقیق از رایحه‌های ماندگار برای سلیقه‌هایی که به کیفیت و جزئیات اهمیت می‌دهند.</p>
+            </div>
+
+            <div>
+                <h3 class="footer-heading">خرید و مشاوره</h3>
+                <ul class="footer-list">
+                    <li><i class="fas fa-headset"></i><span dir="ltr">۰۲۱ **** ۰۲۸۰۰</span></li>
+                    <li><i class="fas fa-headset"></i><span dir="ltr">۰۱۲ **** ۰۲۸۰۰</span></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="footer-heading">پیگیری سفارشات</h3>
+                <ul class="footer-list">
+                    <li><i class="fas fa-phone"></i><span dir="ltr">۰۹۱۲ *** ۷۷۱۶</span></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="footer-heading">ساعات کار</h3>
+                <ul class="footer-list">
+                    <li><i class="fas fa-calendar-day"></i><span>شنبه تا پنجشنبه · ۹:۰۰ تا ۲۱:۰۰</span></li>
+                    <li><i class="fas fa-calendar-day"></i><span>جمعه · ۱۰:۰۰ تا ۱۸:۰۰</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© ۲۰۲۶ گالری پالادیوم · تمامی حقوق محفوظ است</span>
+            <span>info@gallerypalladium.com &nbsp; · &nbsp; @gallery_palladium</span>
+        </div>
+    </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+    const perfumes = [
+        {
+            id: 1, name: "ادوپرفیوم بربری", brand: "BURBERRY", price: "۹,۵۰۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/burberry.jpg') }}",
+            description: "عطری گرم و چوبی با رایحهٔ دارچین و چرم، مناسب برای مجالس رسمی و شب‌های خاص. این ادکلن با ماندگاری بالا و پخش بوی عالی، انتخابی بی‌نظیر برای آقایان شیک‌پوش است.",
+            notes: "نت‌های اولیه: دارچین، مرکبات | نت‌های میانی: چرم، چوب سدر | نت‌های پایه: کهربا، وانیل"
+        },
+        {
+            id: 2, name: "جورجیو آرمانی آکوا دی جیو", brand: "GIORGIO ARMANI", price: "۸,۷۰۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/giorgio.jpg') }}",
+            description: "رایحه‌ای تازه و دریایی با نت‌های مرکبات و کهربا. این عطر الهام گرفته از دریای مدیترانه است و حس طراوت و انرژی را به شما هدیه می‌دهد. ماندگاری بالا و پخش بوی عالی.",
+            notes: "نت‌های اولیه: لیمو، ترنج | نت‌های میانی: رزماری، مریم | نت‌های پایه: گلسنگ، کهربا"
+        },
+        {
+            id: 3, name: "میس دیور بلومینگ بوکه", brand: "DIOR", price: "۷,۲۰۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/dior.jpg') }}",
+            description: "رایحه‌ای لطیف و گل‌دار با نت‌های یاس، گل صدتایی و گل‌های بهاری. این عطر زنانه، انتخابی عالی برای روزهای بهاری و مهمانی‌های دوستانه است.",
+            notes: "نت‌های اولیه: گلابی، ترنج | نت‌های میانی: یاس، گل صدتایی | نت‌های پایه: چوب سدر، مشک"
+        },
+        {
+            id: 4, name: "کرید اونتوس", brand: "CREED", price: "۱۲,۰۰۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/creed.jpg') }}",
+            description: "شاهکار برند کرید با رایحهٔ آناناس، چرم و چوب صندل. این عطر مردانه، نمادی از قدرت و موفقیت است و یکی از گران‌قیمت‌ترین و محبوب‌ترین عطرهای جهان محسوب می‌شود.",
+            notes: "نت‌های اولیه: آناناس، سیب | نت‌های میانی: چرم، یاس | نت‌های پایه: چوب صندل، کهربا"
+        },
+        {
+            id: 5, name: "شنل کوکو مادمازل", brand: "CHANEL", price: "۱۶,۹۵۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/coco.jpg') }}",
+            description: "عطری کلاسیک و ماندگار با رایحهٔ گل سرخ، یاس و مشک، نمادی از ظرافت و زیبایی زنانه. این عطر برای زنان شیک‌پوش و مدرن طراحی شده است.",
+            notes: "نت‌های اولیه: پرتقال، برگاموت | نت‌های میانی: گل سرخ، یاس | نت‌های پایه: مشک، وانیل"
+        },
+        {
+            id: 6, name: "بولگاری بی ال وی", brand: "BVLGARI", price: "۶,۹۰۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/bvlgari.jpg') }}",
+            description: "رایحه‌ای گرم و تند با نت‌های چای سیاه، چوب و کهربا. این عطر مردانه، حس آرامش و اعتماد به نفس را به شما منتقل می‌کند.",
+            notes: "نت‌های اولیه: چای سیاه، برگاموت | نت‌های میانی: چوب، وتیور | نت‌های پایه: کهربا، مشک"
+        },
+        {
+            id: 7, name: "دلچه گابانا لایت بلو", brand: "DOLCE & GABBANA", price: "۱۷,۴۰۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/dolce.jpg') }}",
+            description: "رایحه‌ای نشاط‌آور و سرشار از انرژی. این ادکلن زنانه با رایحه‌ای بسیار دلپذیر و تازه، حس خوب و انرژی بالایی برایتان رقم می‌زند. مناسب برای روزهای گرم تابستان.",
+            notes: "نت‌های اولیه: لیمو، سیب | نت‌های میانی: یاس، رز | نت‌های پایه: چوب سدر، کهربا"
+        },
+        {
+            id: 8, name: "سی کی وان", brand: "CALVIN KLEIN", price: "۱۴,۸۰۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/calvin.webp') }}",
+            description: "عطری خنک و شیرین. این عطر در سال 1994 به بازار عرضه شد و همچنان یکی از محبوب‌ترین عطرهای جهان است. رایحه‌ای تازه و جوان‌پسند برای همه روزها.",
+            notes: "نت‌های اولیه: لیمو، نعناع | نت‌های میانی: یاس، رز | نت‌های پایه: مشک، وانیل"
+        },
+        {
+            id: 9, name: "جیوانچی اینسنس اولترامارین", brand: "GIVENCHY", price: "۹,۱۰۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/givenchy.jpg') }}",
+            description: "عطری کلاسیک و مردانه. خنک و تلخ. این عطر در سال 1995 به بازار عرضه شد و همچنان طرفداران بسیاری دارد. مناسب برای آقایان با سلیقهٔ خاص.",
+            notes: "نت‌های اولیه: ترنج، رزماری | نت‌های میانی: میخک، دارچین | نت‌های پایه: چوب سدر، کهربا"
+        },
+        {
+            id: 10, name: "گوچی بلوم", brand: "GUCCI", price: "۱۱,۶۰۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/gucci.jpg') }}",
+            description: "عطری ملایم و شیرین. این عطر در سال 2017 به بازار عرضه شد و یکی از عطرهای خاص و محبوب گوچی است. رایحه‌ای گل‌دار و زنانه با ماندگاری بالا.",
+            notes: "نت‌های اولیه: گل سرخ، یاس | نت‌های میانی: زنبق، سوسن | نت‌های پایه: مشک، چوب صندل"
+        },
+        {
+            id: 11, name: "مونت بلنک استار والکر", brand: "MONT BLANC", price: "۸,۵۵۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/mont.jpg') }}",
+            description: "عطری تند و تلخ. این عطر در سال 2005 به بازار عرضه شد و یکی از عطرهای محبوب مونت بلنک است. رایحه‌ای مردانه و جذاب برای استفاده روزمره.",
+            notes: "نت‌های اولیه: دارچین، هل | نت‌های میانی: چوب سدر، چرم | نت‌های پایه: کهربا، وانیل"
+        },
+        {
+            id: 12, name: "پاکو رابان وان میلیون", brand: "PACO RABANNE", price: "۱۷,۸۵۰,۰۰۰",
+            image: "{{ url_for('static', filename='photos/paco.jpg') }}",
+            description: "عطری تند و تلخ. این عطر در سال 2008 به بازار عرضه شد و یکی از پرطرفدارترین عطرهای مردانه جهان است. رایحه‌ای جذاب و ماندگار با شیشه‌ای طلایی و خاص.",
+            notes: "نت‌های اولیه: دارچین، نعناع | نت‌های میانی: چرم، چوب | نت‌های پایه: کهربا، وانیل"
+        }
+    ];
+
+    const productsSection = document.getElementById("catalog");
+    const detailPage = document.getElementById("detailPage");
+    const mainContent = document.getElementById("mainContent");
+
+    function cardKey(event, id) {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            showDetail(id);
+        }
+    }
+
+    function goHome() {
+        detailPage.classList.remove("is-visible");
+        productsSection.style.display = "";
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function scrollToFooter(event) {
+        if (event) event.preventDefault();
+        const footer = document.getElementById("contact");
+        footer?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function showDetail(id) {
+        const perfume = perfumes.find(item => item.id === id);
+        if (!perfume) return;
+
+        productsSection.style.display = "none";
+        detailPage.classList.add("is-visible");
+
+        document.getElementById("detailImage").src = perfume.image;
+        document.getElementById("detailImage").alt = perfume.name;
+        document.getElementById("detailBrand").textContent = perfume.brand;
+        document.getElementById("detailTitle").textContent = perfume.name;
+        document.getElementById("detailPrice").innerHTML = `${perfume.price} <span class="currency">تومان</span>`;
+        document.getElementById("detailDescription").textContent = perfume.description;
+        document.getElementById("detailNotes").textContent = perfume.notes;
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function closeDetail() {
+        goHome();
+    }
+
+    let toastTimer;
+
+    function addToCart() {
+        showToast("این نسخه رابط کاربری سبد خرید را آماده کرده است؛ اتصال به سیستم سفارش می‌تواند در بک‌اند انجام شود.");
+    }
+
+    function showToast(message) {
+        const toast = document.getElementById("toast");
+        toast.textContent = message;
+        toast.classList.add("is-visible");
+
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+            toast.classList.remove("is-visible");
+        }, 3200);
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+1.2 version
+seo:
+some files have to be created in order to improve the seo. [done]
+the website has been up for a while we can have real comments section now. (do the front-end part and then ill do the back-end)
+
+other:
+new demos shall be added to website.
+profile.html
+comment.html + base
+departeman images has to be resized.
+
+
+
+2.0 great update:
+seo:
+we have to crete the blog and upload our first essay.
+
+full redesign:
+move the front-end to react and maybe even three.js and more in update
+redesign the front-end using 60-30-10 methode? or keep it for 1.3 update? / alternative
+ : our site looks a bit cosmic now and we also have a galactic demo too,
+so we can make our site even more cosmetic by improving the gradiant and addin star_like gridiants
++ animation
+take a look at https://fantasy.co/ , https://www.webtonic.io/ , https://gapagency.ir/ ,https://urumsima.ir/ first.
+more original ai pictures and even videos.
+مانور اساسی بدیم روی ارزان بودن کار، انگار مزیتمون همینه.
+Enamd
+other parts:
+
+artek brand tag has to be created.
+the view of site on mobile isnt so pleasent, esspecially in /about page.
+we can even 
+hakhamaneshi demo is too heavy , detect the problems and fix them.
+
+
+Farzad 27 Aban 1405.
+
+
+
+

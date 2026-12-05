@@ -1,0 +1,10 @@
+/* TEAM */
+ARTEK Studio
+
+/* TECHNOLOGY */
+Python, Flask, SQLAlchemy, SQLite, HTML, CSS, JavaScript
+
+/* SITE */
+Website: https://artek-studio.ir
+Language: Persian (fa-IR)
+Market: Iran
